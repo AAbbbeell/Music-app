@@ -1,0 +1,6 @@
+{
+  "name": "Music Player",
+  "description": "A simple, clean, and modern music streaming application inspired by YouTube Music.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
